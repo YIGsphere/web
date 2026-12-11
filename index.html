@@ -47,7 +47,7 @@ $("#footer").load("footer.html");
 </div>
 
 <!-- start slider section -->
-<div id="top_section" class=" banner_main">
+<div id="top_section" class="banner_main home_banner">
    <div class="container">
       <div class="row">
          <div class="col-md-12">
@@ -57,38 +57,31 @@ $("#footer").load("footer.html");
                   <li data-target="#myCarousel" data-slide-to="1"></li>
                </ol>
                <div class="carousel-inner">
-                  <div class="carousel-item active">
+                  <div class="carousel-item active" data-about-label="关于公司" data-contact-label="联系我们">
                      <div class="container-fluid">
                         <div class="carousel-caption relative">
                            <div class="bluid">
-                              <h1> 磁振精密材料  <br> 钇铁石榴石(YIG) </h1>
+                              <h1 class="hero_title_zh"> 磁振精密材料  <br> 钇铁石榴石(YIG) </h1>
+                              <h3> 核心材料，驱动自旋与量子前沿 </h3>
                               <p>
-                                 近年来，YIG 球体在科研和工业应用中变得越来越重要，凭借其超低耗散的铁磁共振、超高的自旋密度、性能持续稳定，
-                                 不断推动着 微波技术、自旋电子学 和 量子计算 等领域的创新。
-                                 YIG（钇铁石榴石）自1950年代首次合成以来，就大规模应用在高性能的的微波谐振器、滤波器、隔离器和环形器中，
-                                 历经超过半个世纪的检验，依然在工业领域大放光彩。
-                                 新世纪以来, YIG更是获得了越来越多的关注，不断发现的新现象、比如 
-                                 非线性克尔效应引起的双稳态(Bistability)、
-                                 耗散耦合引发的能级吸引（level attraction）、
-                                 泵诱导磁子模式（Pump-induced magnon modes）等等。
-                                 这使其成为下一代高性能通信和信号处理系统的关键材料带来了巨大的潜力。
-                                 推动着自旋计算、量子信息处理 和 精密磁传感等技术的发展。
-                                 随着对更快、更先进高效技术的需求不断增长，YIG 球体正成为前沿研究和工业应用的核心材料。
-                                 YIG虽小，经纬俱全。前沿研究，不可不查。
+                                 钇铁石榴石（YIG）单晶球体凭借超低耗散的铁磁共振（FMR）、极高的自旋密度以及卓越的性能稳定性，已成为现代微波技术、自旋电子学与量子计算领域的核心基石材料。
+                                 自 20 世纪 50 年代首次合成以来，YIG 便广泛应用于高性能微波谐振器、滤波器、隔离器及环形器中，历经半个多世纪的工业严苛检验。
+                                 进入新世纪，随着非线性克尔双稳态（Bistability）、耗散耦合能级吸引（Level Attraction）及泵浦诱导磁子模式（Pump-induced Magnon Modes）等前沿物理现象的陆续发现，
+                                 YIG 球体在下一代高速通信、自旋计算、量子信息处理及精密磁传感等领域展现出巨大的应用潜力。
+                                 YIG 虽小，经纬俱全；前沿探索，由此启航。
                               </p>
-
+                              <h3> 关于磁振精密材料 </h3>
                               <p>
-                                 磁振精密材料于2020年成立，在中国、加拿大两国运营，产品主要供应国内，超过25家国内一流高校和企业选择了我们。而且还在不断扩大。
-                                 供应量从最初的每年不足20颗增长到如今每年近千颗，我们提供完整的质量保障和细心的客户服务。
+                                 关于磁振精密材料
+                                 磁振精密材料成立于 2020 年，在中国与加拿大两地同步运营。
+                                 凭借严苛的品控体系与专业的技术支持，我们已赢得超过 30 家一流高校、科研院所及高新技术企业的长期信赖。
+                                 公司年供应量从创立初期的不足 20 颗跃升至如今的近千颗，致力于为全球科研与工业客户提供高一致性、可溯源的 YIG 单晶球体及全流程无忧采购体验。
                               </p>
-
-
-                              <a class="read_more" href="qualifications.html">关于公司 </a><a class="read_more" href="#idfooter">联系我们 </a>
                            </div>
                         </div>
                      </div>
                   </div>
-                  <div class="carousel-item">
+                  <div class="carousel-item" data-about-label="About Company" data-contact-label="Contact us">
                      <div class="container-fluid">
                         <div class="carousel-caption relative">
                            <div class="bluid">
@@ -100,13 +93,13 @@ $("#footer").load("footer.html");
                               <p>
                                  Founded in 2020, Our busniess operates in China and Canada, supplying top universities and companies across China. Our supply has grown from fewer than 20 units per year to nearly 1,000, with a focus on quality assurance and excellent customer service.
                               </p>
-
-
-                              <a class="read_more" href="qualifications.html"> About Company </a><a class="read_more" href="#idfooter">Contact us </a>
                            </div>
                         </div>
                      </div>
                   </div>
+               </div>
+               <div class="bluid hero_actions">
+                  <a class="read_more" href="qualifications.html">关于公司</a><a class="read_more" href="#idfooter">联系我们</a>
                </div>
                <a class="carousel-control-prev" href="#myCarousel" role="button" data-slide="prev">
                <i class="fa fa-angle-left" aria-hidden="true"></i>
@@ -155,9 +148,12 @@ $("#footer").load("footer.html");
                                        <i><img src="images/agent.jpg" alt="#"/></i>
                                        <h3> 中国境内 <br> 解决方案 </h3>
                                        <p>
-                                          我们在国内的库存有着各种规格的YIG球体，从产业上经常使用的直径0.2mm-0.5mm，以及科研中经常使用的直径1mm和2mm。
-                                          部分晶体确定了晶向并被安装在了氧化铝陶瓷杆上，可以深入研究 <a href="https://zhuanlan.zhihu.com/p/635766992" style="color:blue"> 磁晶各向异性场 </a>，亦可为参数要求苛刻的产品找到
+                                          我们在中国大陆设有常备现货库，涵盖从工业级（直径 0.2 mm – 0.5 mm）到科研级（直径 0.2 - 1.0 mm – 2.0 mm）的多规格 YIG 单晶球体，随时响应您的研发与量产需求。
+                                          同时，我们提供已完成精密晶向定位并封装于氧化铝陶瓷杆的定向组件，助力科研人员深入探索
+                                          <a href="https://zhuanlan.zhihu.com/p/635766992" style="color:blue"> 磁晶各向异性场 </a>，
+                                          也为对温漂敏感的精密微波器件精准锁定
                                           <a href="https://zhuanlan.zhihu.com/p/636051180" style="color:blue">温度平衡轴</a>。
+                                          同时我们提供氧化铝陶(Al2O3)和氮化铝(AlN)瓷杆的订制服务，满足不同科研与工业应用的需求。
                                        </p>
                                        <a class="read_more" href="./files/磁振精密材料产品报价单.pdf" download>最新库存</a>
                                  </div>
@@ -167,13 +163,11 @@ $("#footer").load("footer.html");
                               <div class="col-md-4">
                                  <div class="bo_ho we_box text_align_left">
                                        <i><img src="images/clock.png" alt="#"/></i>
-                                       <h3> 时间检验 <br> 品质保障 </h3>
+                                       <h3> 严苛品控 <br> 对标国际 </h3>
                                        <p> 
-                                          最初我们的产品由美国公司
-                                          <a href="https://www.ferrisphere.com/" style="color:blue">Ferri-sphere</a>
-                                          提供，但是与其总裁 Joe Maida 的合作并不总是一帆风顺。
-                                          不可否认，Ferrisphere曾经提供过高质量的产品。但是其信誉促使我们不得不走上了其他方案整合的道路。 
-                                          经过半年的磨合，我们的产品成功替代了Ferrisphere。
+                                         为彻底消除海外供应链波动与断供风险，磁振精密材料依托多年行业积淀，构建了独立、成熟且高度可控的研发与供应链体系。
+                                         从单晶生长、宝石级精密球磨到专属退火工艺，每一颗 YIG 球体均经过严苛的参数验证。
+                                         实践证明，我们的产品在铁磁共振线宽、球度及表面光洁度等核心指标上，已全面达到国际老牌厂商的同类水准，成为众多科研院所与企业实现高质量稳定供应的可靠之选。
                                        </p>
                                        <a class="read_more" href="YIGproduct.html">产品明细</a>
                                  </div>
@@ -182,10 +176,12 @@ $("#footer").load("footer.html");
                               <div class="col-md-4">
                                  <div class="bo_ho we_box text_align_left">
                                        <i><img src="images/package.png" alt="#"/></i>
-                                       <h3> 发货保证 <br> 消除风险 </h3>
+                                       <h3> 极速交付 <br> 下单无忧 </h3>
                                        <p>
-                                          各种标准规格的YIG球在河北省总部的仓库内，取决于需求的紧迫程度，使用标准或加急顺丰快递，全国大部可两日内送达。
-                                          定制YIG球无需预付款，确定合同后我们随即开始备货，消除漫长的制作周期过程中的风险，快速跨国运输服务，让客户高枕无忧。
+                                          依托位于河北省总部的常备仓储中心，各类标准规格 YIG 球体均可实现现货直发。
+                                          根据您的项目紧迫程度，我们灵活匹配顺丰标准或加急空运服务，国内绝大多数地区两日内即可送达。
+                                          针对非标定制需求，我们推出**“零预付款”合作模式**——合同确认后即刻启动排产与备货，为您彻底免除长周期定制中的资金占用与交付风险。
+                                          同时，依托成熟高效的跨境物流通道，为海内外客户提供安全、快捷的一站式门到门交付体验。
                                        </p>
                                        <a class="read_more" href="Shippment.html">发货详情</a>
                                  </div>
@@ -205,11 +201,14 @@ $("#footer").load("footer.html");
                               <div class="col-md-4">
                                  <div class="bo_ho we_box text_align_left">
                                        <i><img src="images/purchase.png" alt="#"/></i>
-                                       <h3>提供便捷 <br> 采购流程</h3>
+                                       <h3> 一站式采购 <br> 售后无忧</h3>
                                        <p> 
-                                          我们为您完成采购、跨国运输、报关清关、提供发票报销等一条龙服务。
-                                          最大限度的提供方便的采购方式。采购流程全部在国内完成，无需跨境。
-                                          <br> <b>售后服务：</b>长达一年的质量保证以及7日无条件退货。一些参数测量也可以被定制。
+                                          我们为您包办国际采购、跨境物流、报关清关及国内合规开票等全流程手续。
+                                          国内客户无需处理繁琐的进出口单证与外汇结算，全程在国内即可轻松完成订购与财务报销。
+
+                                          <i>• 无忧售后承诺：所有产品均享有长达一年的质量保证及 7 日无条件退换货服务。</i>
+
+                                          <i>• 定制化参数检测：支持根据您的特定实验或产线需求，提供定制化的磁学与几何参数测量报告。</i>
                                        </p>
                                        <a class="read_more" href="OrderExample.html">具体流程</a>
                                  </div>
@@ -217,12 +216,15 @@ $("#footer").load("footer.html");
                               <!-- box - 2-2 -->
                               <div class="col-md-4">
                                  <div class="bo_ho we_box text_align_left">
-                                       <i><img src="images/covid.png" alt="#"/></i>
-                                       <h3> 挽回损失 <br> 诚意满满 </h3>
+                                       <i><img src="images/inspection-payment.svg" alt=""/></i>
+                                       <h3> 验货付款 <br> 诚意满满 </h3>
                                        <p>
-                                          我方于2025年1月起 <b>郑重承诺：</b>凡因遇到其他YIG生产公司付款后不发货、质量不达标，向我方提供证据后，
-                                          我们提供<b style="color:blue" >所有库存商品7折+免税的待遇。</b>
-                                          中国大陆的客户可以先发货、验收合格后付款。若不合格则只需原路退回。国际客户可享同样折扣，但需先款后货。
+                                          我们深知精密实验与研发进度对材料可靠性的严苛要求。
+                                          为彻底消除您的采购顾虑，凡首次与磁振精密建立合作，
+                                          或曾因既往供应链不稳定而导致研发受阻的客户，均可申请享受我们的**“零风险信任计划”**
+                                          <i>先货后款，验收无忧：</i> 中国大陆高校及企业客户支持**“先发货、验收合格后再付款”**；
+                                             若实测参数未达约定标准，支持无条件原路退回，让您零风险验证产品品质。
+
                                        </p>
                                        <a class="read_more" href="WhyNoMoreYIG.html"> 发生了什么 </a>
                                  </div>
@@ -233,10 +235,10 @@ $("#footer").load("footer.html");
                                        <i><img src="images/consulting.png" alt="#"/></i>
                                        <h3>咨询服务 <br>促进合作</h3>
                                        <p>
-                                          我们的技术人员有着使用YIG球的丰富经验，提供科研实验的咨询服务。 
-                                          公司购买了一套网分仪、磁铁系统、以及微带传输线。可以满足测量YIG线宽的需求。
-                                          此外我们还有专业MATLAB、Python、LABVIEW仪器控制、数值分析的丰富经验。
-                                          寻求促成科研合作。
+                                          磁振精密不仅提供高品质 YIG 晶体，更是一支深谙磁学实验与微波测量的专业技术团队。
+                                          我们致力于与海内外高校及科研机构建立深度的产学研合作：
+                                          <i> 完备的硬件测试平台：</i> 公司自备矢量网络分析仪（VNA）、电磁铁系统及微带传输线测试夹具，可为您提供专业的 YIG 铁磁共振线宽实测与性能评估。
+                                          AI时代，细节技术问题不再是科研的瓶颈。后AI时代反而更加考验科研的资源整合能力。我们致力于为科研团队提供全方位的技术支持与资源整合服务，助力科研高效推进。
                                        </p>
                                        <a class="read_more" href="https://github.com/zhaoyutong43210/Data_analysis"> Github开源项目 </a>
                                  </div>
@@ -270,27 +272,33 @@ $("#footer").load("footer.html");
             <div class="row">
                <div class="col-md-12">
                   <div class="titlepage text_align_center">
-                     <h2>YIG材料的前世今生</h2>
+                     <h2> YIG 材料的前世今生：磁学领域的“果蝇” </h2>
 
-                     <p>1956年， 来自贝尔实验室的 Bertaut 和 Forrat 首次合成了YIG晶体。</p>
+                     <p> 1956 年，贝尔实验室的科学家 Bertaut 和 Forrat 首次成功合成了钇铁石榴石（YIG）晶体，由此开启了现代微波磁学与自旋电子学的新篇章。 </p>
 
-                     <p> 美国物理学家<a href="https://en.wikipedia.org/wiki/Charles_Kittel" style="color:aliceblue">Charles Kittel(1916-2019)</a>
-                        所著《固体物理学导论》(Introduction to Solid State Physics)是中第一本集大成之作。
-                        Kittle把YIG比作磁性材料的“果蝇”(the fruitfly of magnetism)<a href="https://doi.org/10.1016/0304-8853(90)90101-U" style="color:aliceblue">[1]</a>, 
-                        犹如遗传学之父 摩尔根 通过果蝇了解了遗传定律，YIG的简单立方晶格结构、明确的化学成分以及微波频段下超低的磁性损耗，使得它特别适合研究自旋波、磁光效应和静磁特性。</p>
+                     <p> 美国著名物理学家<a href="https://en.wikipedia.org/wiki/Charles_Kittel" style="color:aliceblue">Charles Kittel(1916-2019)</a>
+                         在其经典著作《固体物理学导论》（Introduction to Solid State Physics）中，将 YIG 形象地比喻为磁性材料领域的“果蝇”（the fruit fly of magnetism）。
+                         正如遗传学之父摩尔根通过果蝇揭示了遗传定律一样，YIG 凭借高度对称的立方晶格结构、纯净的化学组分以及微波频段下极低的磁阻尼损耗，成为研究自旋波动力学、磁光效应及静磁特性的理想载体。
+                     </p>
                      
-                     <p> 自YIG材料发现以来，YIG就被广泛应用于YIG微波器件，与电磁铁线圈或者永磁铁相配合，其中包括快速可调、互易、非互易 的 YIG带通滤波器、YIG带阻滤波器、YIG调谐振荡器还有
-                        频率合成器。
-                        应用频段通常在3GHz-50GHz之间。
-                        商业器件的设计需要仔细定位和精准的温度控制。
-                        早期的 频谱分析仪 和 网络矢量分析仪 都依赖YIG器件<a href="https://www.microwaves101.com/encyclopedias/yig-technology" style="color:aliceblue">[2]</a>
+                     <p> 自问世以来，YIG 便与电磁铁线圈或永磁体相结合，广泛应用于 3 GHz – 50 GHz 频段的高性能微波器件中——包括快速可调、
+                        互易及非互易的 YIG 带通/带阻滤波器、YIG 调谐振荡器（YTO）以及频率合成器。
+                        早期的频谱分析仪和矢量网络分析仪等精密测试仪器，均高度依赖 YIG 器件实现精准调谐与温控稳频。
+                        <a href="https://www.microwaves101.com/encyclopedias/yig-technology" style="color:aliceblue">[2]</a>
                         <a href="https://docs.keysight.com/kkbopen/yig-spheres-the-gems-in-your-signal-analyzer-604584429.html" style="color:aliceblue">[3]</a>
                         <a href="https://www.microlambdawireless.com/updates/what-is-yig-and-why-does-it-work-so-well/" style="color:aliceblue">[4]</a>
                         。
                      </p>
-                     <p>  高质量单晶YIG大都使用区熔法生长。破碎成小块后使用宝石级别的球磨机进行长达几个星期的抛光直到表面粗糙度小于200纳米。
-                        而后YIG进行参数保密的退火处理，进一步提升其品质因数（Q值&gt;200） 。
-                        我们的产品被证明和民用市场主导者MicroLambda Wireless使用的YIG有着相同品质，与德国的Matesy的球体相比有着成本优势。</p>
+                     <p>  高品质单晶 YIG 球体的诞生需要极为严苛的制备工艺：
+                        首先采用区熔法（Floating Zone Method）生长出高纯度单晶，随后将其切割成微粒，放入宝石级球磨机中进行长达数周的精密研磨与抛光，
+                        直至表面粗糙度小于 200 纳米；
+                        最后通过专属热处理退火工艺进一步消除内部应力，使其获得极高的品质因数（Q 值 > 200）。
+                     </p>
+
+                     <p>  
+                        经大量实测与客户反馈验证，磁振精密提供的 YIG 球体在核心磁学性能与表面工艺上，全面对标国际民用微波市场主导者 MicroLambda Wireless 所采用的晶体标准；
+                        同时，相比德国 Matesy 等欧洲同类产品，具备更显著的综合成本优势与交期灵活性。
+                     </p>
                      <!-- <p> 21世纪10年代以来，YIG球在科研上的应用越来越多，尤其是涉及到量子信息和量子光学领域 </p> -->
 
 
@@ -303,7 +311,7 @@ $("#footer").load("footer.html");
 
       <!-- end about -->
       <!-- portfolio -->
-      <div class="portfolio">
+      <div class="portfolio portfolio_inspiration">
          <div class="container">
             <div class="row">
                <div class="col-md-12">
@@ -323,8 +331,8 @@ $("#footer").load("footer.html");
                               <a href="./files/yig_sphere_keyword/YIG_sphere-academic-keyword-occurrence-1956-2024.csv"><i class="fa-solid fa-database" aria-hidden="true"></i>数据</a>
                            </div>
                            <h3>谷歌学术中的“YIG Sphere”统计</h3>
-                           <p>1956年YIG材料发现以来，1950-2000年为平稳发展期、2000-2010年为线性增长期、2010年以后呈指数快速增长趋势。
-                              2021年有超过600篇文章。2024年全年提及YIG球体的科研文章破千，达1240篇。数据可供下载。
+                           <p> 自 1956 年 YIG 晶体问世以来，相关研究经历了 1950–2000 年的平稳奠基期与 2000–2010 年的线性增长期；
+                              2010 年后，随着量子信息与自旋电子学的兴起，发文量呈指数级爆发——2021 年单年突破 600 篇，2024 年全年提及 YIG 球体的科研论文已高达 1,240 篇。
                               Graph by Yutong (2024.01 updated, 2022.08 created)
                            </p>
                         </div>
@@ -345,10 +353,10 @@ $("#footer").load("footer.html");
                               
                            </div>
                            <h3> 光泵浦诱导磁子态(PIM)</h3>
-                           <p> 2023年首次发现一种全新的磁共振模式——pump-induced magnon mode可以产生无电子噪声的频率梳，伴随着巨大的应用潜力。
-                              2024年又发现通过奇异点能大幅增强该现象，使得低功率下的频率梳高度可调。
+                           <p> 2023 年首次在实验中观测到该全新磁共振模式，可生成无电子噪声的微波频率梳；
+                              2024 年研究进一步表明，引入奇异点（Exceptional Points）可显著放大这一效应，实现低驱动功率下的高度可调频率梳输出。
 
-                              Phys.Rev.Let. 130.4 (2023): 046705. & Nature Physics (2024): 1-6.
+                              Phys. Rev. Let. 130.4 (2023): 046705. & Nature Physics (2024): 1-6.
 
                            </p>
 
@@ -368,8 +376,10 @@ $("#footer").load("footer.html");
                            <a href="https://phys.org/news/2023-05-highly-device-polariton-based-coherent-microwave.html"><i class="fa-solid fa-newspaper"　aria-hidden="true"></i>报导</a>
                            </div>
                            <h3> 增益驱动的磁极化子</h3>
-                           <p>  2017年开始，用反馈电路产生增益的磁极化子开始成为明星课题。其中观察到了磁振子五胞胎模式、宏观尺度的相干/耗散耦合、
-                                类范德波尔的极化子自震荡、磁子-光子同步以及相干微波放大等有趣现象。 Phys.Rev.Let. 130.14 (2023): 146702. etc...
+                           <p>  2017年以来，通过有源反馈电路引入增益开始成为明星课题。
+                              研究人员在宏观尺度上相继观测到磁振子五重态、相干与耗散耦合竞争、
+                              类范德波尔极化子自激振荡、磁子-光子同步以及相干微波放大等丰富动力学现象。
+                              Phys.Rev.Let. 130.14 (2023): 146702. etc...
                               </p>
                                 
                         </div>
@@ -387,7 +397,7 @@ $("#footer").load("footer.html");
                               <a href="https://sci-hub.se/https://www.nature.com/articles/nphys3347"><i class="fa-solid fa-eye"　aria-hidden="true"></i></a>
                            </div>
                            <h3>磁振子自旋电子学</h3>
-                           <p>磁振子是量子化的自旋波。自旋流比电流可携带、传输和处理更多信息。磁子与自旋波结合可克服现代电子学的欧姆损耗。非线性相互作用的逻辑电路可以设计得更小。
+                           <p> 利用量子化的自旋波（磁振子）作为信息载体，可有效规避传统电子器件中的焦耳热与欧姆损耗，为构建超低功耗、微型化的非线性自旋逻辑电路开辟了新路径。
                               Chumak, Andrii V., et al. "Magnon spintronics." Nature physics 11.6 (2015): 453-461.</p>
 
                         </div>
@@ -405,7 +415,9 @@ $("#footer").load("footer.html");
                            <a href="https://sci-hub.se/https://www.science.org/doi/full/10.1126/sciadv.1501286"><i class="fa-solid fa-eye"　aria-hidden="true"></i></a>
                            </div>
                            <h3>腔-磁振子动力学</h3>
-                           <p>辐射压力和电致伸缩力与电磁场耦合，呈现出声子-磁子耦合。 Zhang, Xufeng, et al. "Cavity magnomechanics." Science advances 2.3 (2016): e1501286.</p>
+                           <p>
+                              借助微波辐射压力与磁致伸缩效应，将电磁场、磁振子与机械声子三者强耦合，在宏观量子态制备与高精度弱力/磁场传感领域展现出独特优势。
+                              Zhang, Xufeng, et al. "Cavity magnomechanics." Science advances 2.3 (2016): e1501286.</p>
                         </div>
                      </figure>
                   </div>
@@ -421,7 +433,8 @@ $("#footer").load("footer.html");
                            </div>
                            
                            <h3>非线性磁振子中的双稳态</h3>
-                           <p> 磁振子中由于克尔效应，观测到磁子-极化激元双稳态。为后来的非线性及混沌现象开辟了道路。
+                           <p> 依托 YIG 晶体中的磁振子克尔（Kerr）非线性效应，实验首次证实了腔磁振子极化激元的双稳态行为，
+                              为后续探索非互易传输、量子混沌及非经典态操控奠定了实验基础。
                               Wang, Yi-Pu, et al. "Bistability of cavity magnon polaritons." Physical review letters 120.5 (2018): 057202.</p>
                         </div>
                      </figure>
@@ -459,7 +472,9 @@ $("#footer").load("footer.html");
                      <h2> 荣誉合作机构</h2>
                      <p class="global_clients_intro">
                      我们产品质量卓越，服务态度周到。
-                     自2020年至今，已经有超过30所一流大学和科研机构选择了我们。
+                     自 2020 年创立至今，磁振精密材料凭借稳定可靠的晶体品质与全流程技术服务，已累计为超过 30 所国内外一流高校、
+                     科研院所及前沿实验室提供 YIG 单晶球体与定制化解决方案。
+                     我们的产品已助力多个课题组在国际权威物理期刊发表高水平研究成果。
                   </p>
                   </div>
                </div>
@@ -531,8 +546,8 @@ $("#footer").load("footer.html");
                      <h2> 走向世界 </h2>
                   </div>
                   <p class="global_clients_intro">
-                     我们主要的业务集中在中国大陆。随着磁光产业的发展，我们的客户以及合作伙伴逐渐拓展到覆盖全球多个城市。
-                     我们的产品远销亚洲、北美洲和欧洲。
+                     依托中国与加拿大双运营中心的协同优势，磁振精密材料深耕中国大陆科研与工业市场，同时将高品质 YIG 晶体远销世界其他科技中心。
+                     随着量子信息、自旋电子学与新一代高频通信产业的蓬勃发展，我们将持续完善全球供应链与本地化技术支持网络，致力于成为全球科研人员与精密微波工程师最值得信赖的材料伙伴。
                   </p>
                </div>
                <div class="col-md-12">
@@ -561,6 +576,86 @@ $("#footer").load("footer.html");
       <!-- Javascript files-->
       <script src="js/bootstrap.bundle.min.js"></script>
       <script src="js/custom.js"></script>
+      <script>
+         (function () {
+            var carousel = document.getElementById("myCarousel");
+            var slides = carousel.querySelectorAll(".carousel-item");
+            var actions = carousel.querySelectorAll(".hero_actions .read_more");
+            var pending = false;
+
+            function updateHeroHeight() {
+               if (carousel.querySelector(".carousel-item-next, .carousel-item-prev")) {
+                  pending = true;
+                  return;
+               }
+               pending = false;
+               carousel.classList.add("is-measuring");
+               var maxHeight = 0;
+               slides.forEach(function (slide) {
+                  maxHeight = Math.max(maxHeight, slide.getBoundingClientRect().height);
+               });
+               carousel.style.setProperty("--hero-content-height", Math.ceil(maxHeight) + "px");
+               carousel.classList.remove("is-measuring");
+            }
+
+            $(carousel).on("slide.bs.carousel", function (event) {
+               actions[0].textContent = event.relatedTarget.dataset.aboutLabel;
+               actions[1].textContent = event.relatedTarget.dataset.contactLabel;
+            }).on("slid.bs.carousel", function () {
+               if (pending) {
+                  updateHeroHeight();
+               }
+            });
+            window.addEventListener("resize", updateHeroHeight);
+            if (document.fonts) {
+               document.fonts.ready.then(updateHeroHeight);
+               document.fonts.addEventListener("loadingdone", updateHeroHeight);
+            }
+            updateHeroHeight();
+         })();
+      </script>
+      <script>
+         (function () {
+            var carousel = document.getElementById("we1");
+            var boxes = carousel.querySelectorAll(".we_box");
+            var pending = false;
+
+            function updateBoxHeight() {
+               if (carousel.querySelector(".carousel-item-next, .carousel-item-prev")) {
+                  pending = true;
+                  return;
+               }
+               pending = false;
+               if (!window.matchMedia("(min-width: 768px)").matches) {
+                  carousel.style.removeProperty("--we-box-height");
+                  return;
+               }
+               carousel.classList.add("is-measuring");
+               var maxHeight = 0;
+               boxes.forEach(function (box) {
+                  maxHeight = Math.max(maxHeight, box.getBoundingClientRect().height);
+               });
+               carousel.style.setProperty("--we-box-height", Math.ceil(maxHeight) + "px");
+               carousel.classList.remove("is-measuring");
+            }
+
+            window.addEventListener("resize", updateBoxHeight);
+            $(carousel).on("slid.bs.carousel", function () {
+               if (pending) {
+                  updateBoxHeight();
+               }
+            });
+            carousel.querySelectorAll("img").forEach(function (image) {
+               image.addEventListener("load", updateBoxHeight);
+               image.addEventListener("error", updateBoxHeight);
+            });
+            if (document.fonts) {
+               document.fonts.ready.then(updateBoxHeight);
+               document.fonts.addEventListener("loadingdone", updateBoxHeight);
+            }
+            updateBoxHeight();
+         })();
+      </script>
       <script>
          (function () {
             var mapContainer = document.getElementById("globalClientMap");

@@ -46,6 +46,9 @@ File Name: responsive.css
         font-size: 62px;
         line-height: 71px;
     }
+    .home_banner .bluid h1.hero_title_zh {
+        font-size: 50px;
+    }
     .titlepage h2 {
         font-size: 37px;
         line-height: 41px;
@@ -90,6 +93,9 @@ File Name: responsive.css
     .banner_main .bluid h1 {
         font-size: 84px;
         line-height: 109px;
+    }
+    .home_banner .bluid h1.hero_title_zh {
+        font-size: 67px;
     }
     #we1 a.carousel-control-next,
     #we1 a.carousel-control-prev {
@@ -167,6 +173,9 @@ File Name: responsive.css
         font-size: 50px;
         line-height: 59px;
     }
+    .home_banner .bluid h1.hero_title_zh {
+        font-size: 40px;
+    }
     #top_section {
         height: 1360px;
     }
@@ -191,6 +200,11 @@ File Name: responsive.css
     #ho_nf:hover .portfolio_text,
     .ho_nf:hover .portfolio_text {
         height: 135px;
+        padding: 29px 14px;
+    }
+    .portfolio_inspiration .portfolio_text,
+    .portfolio_inspiration .ho_nf:hover .portfolio_text,
+    .portfolio_inspiration .ho_nf:focus-within .portfolio_text {
         padding: 29px 14px;
     }
     .portfolio_text p {
