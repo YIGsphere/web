@@ -158,23 +158,23 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Istanbul",
-        "name_zh": "伊斯坦布尔"
+        "name": "Munich",
+        "name_zh": "慕尼黑"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [28.9784, 41.0082]
+        "coordinates": [11.5820, 48.1351]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "Aachen",
-        "name_zh": "亚琛"
+        "name": "Berlin",
+        "name_zh": "柏林"
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [6.0839, 50.7753]
+        "coordinates": [13.4050, 52.5200]
       }
     },
     {
