@@ -450,6 +450,11 @@ ul.email li i {
      line-height: 1.1;
 }
 
+.home_banner .bluid h1.hero_title_en {
+     font-size: 64px;
+     line-height: 1.12;
+}
+
 .home_banner .bluid h3 {
      display: table;
      color: #fff;
@@ -615,10 +620,10 @@ ul.email li i {
 /** about **/
 
 .about {
-     background: url(../images/about_bg.jpg);
-     background-position: center;
-     background-repeat: no-repeat;
-     height: 100vh;
+     background: url(../images/about_bg.jpg) center / cover no-repeat;
+     box-sizing: border-box;
+     height: auto;
+     min-height: 100vh;
      padding: 90px 0;
 }
 
@@ -815,6 +820,18 @@ ul.email li i {
 
 .chose_box {
      margin-bottom: 30px;
+}
+
+.chose_box > i {
+     display: block;
+     text-align: center;
+}
+
+.chose_box > i img {
+     display: block;
+     height: auto;
+     margin: 0 auto;
+     max-width: 100%;
 }
 
 .chose_box h3 {

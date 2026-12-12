@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="description" content="回顾 1960 年代 YIG 振荡器从早期原型、国际探索到首款商业产品的发展历程。">
+   <title>YIG 振荡器：激荡 60 年代 | 磁振精密材料</title>
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/responsive.css">
+   <link rel="stylesheet" href="css/yig-oscillator-article.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+   <script src="js/jquery.min.js"></script>
+   <script>
+   $(function(){
+      $("#header").load("header.html");
+      $("#footer").load("footer.html");
+   });
+   </script>
+</head>
+<body class="main-layout">
+   <div id="header"></div>
+   <main class="oscillator-article">
+      <header class="oscillator-hero">
+         <div class="container oscillator-hero-inner">
+            <p class="oscillator-kicker">磁振精密材料 · 技术史</p>
+            <h1>YIG 振荡器系列（一）<br>激荡 60 年代</h1>
+            <p class="oscillator-deck">从 1965 年的实验原型，到 1969 年走向商业化。回看 YIG 球如何进入高频微波振荡器的关键十年。</p>
+            <div class="oscillator-byline"><span>作者：赵宇彤</span><span>主题：YIG 振荡器发展史</span><a href="files/文章3.YIG振荡器系列(一)——激荡60年代.pdf" target="_blank" rel="noopener">查看原 PDF <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+         </div>
+      </header>
+
+      <div class="container oscillator-layout">
+         <aside class="oscillator-aside">
+            <nav class="oscillator-toc" aria-label="文章目录">
+               <strong>文章目录</strong>
+               <a href="#introduction">背景</a>
+               <a href="#first-oscillator">世界上第一个 YIG 振荡器</a>
+               <a href="#improvements">后续优化</a>
+               <a href="#international">日本、美国与英国的尝试</a>
+               <a href="#commercial">1969：商业化起点</a>
+               <a href="#varian">同台竞争：瓦里安</a>
+               <a href="#glossary">术语与参考文献</a>
+            </nav>
+         </aside>
+
+         <article class="oscillator-content">
+            <section id="introduction" class="oscillator-section">
+               <p class="oscillator-lead">振荡器是一种产生精确频率电信号的装置。晶体振荡器广泛应用于电子产品、集成电路、计算机、通信网络与钟表；而当应用需要进入 GHz 高频段时，YIG 振荡器成为重要的技术路线。</p>
+               <p>近些年，压控石英振荡器（voltage-controlled oscillator, VCO）的最高频率逐步扩展到 18 GHz，开始进入 YIG 振荡器的应用范围。尽管 YIG 振荡器单价较高，但在需要超低相位噪声的高质量器件中，仍长期服务于约 5–40 GHz 的高频振荡器市场。原文估计，2021 年北美 YIG 振荡器市场规模可达 2,000 万美元。</p>
+            </section>
+
+            <section id="first-oscillator" class="oscillator-section">
+               <p class="oscillator-kicker">01 / 1965</p>
+               <h2>世界上第一个 YIG 振荡器</h2>
+               <p>世界上第一个 YIG 振荡器原型可以追溯到 1965 年。Cutler-Hammer（现为 Eaton 的一部分）旗下 Airborne Instruments Lab 的工程师 W. J. Dauksher 与 J. J. Hamilton，在《Proceedings of the IEEE》报告了 YIG 调谐振荡器。设计使用 1956 年合成的 YIG 材料：直径 0.050 英寸（约 1.27 mm）的 YIG 球，以及德州仪器 SA-1828 硅晶体管。</p>
+               <p>原型所用材料测得的饱和磁化强度约为 330 高斯、线宽约 1 奥斯特。该材料是为低频应用制作的镓掺杂 Ga:YIG。由于 Ga:YIG 难以直接达到更高频率，工程师使用二次谐波倍频，将输出提升至 8 GHz。</p>
+               <div class="oscillator-gallery">
+                  <figure><img src="images/yig-oscillator-1960s/figure-000.png" alt="YIG 振荡器二次谐波输出功率与频率关系图"><figcaption>二次谐波输出功率与频率的关系。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-001.png" alt="早期 YIG 振荡器电路示意图"><figcaption>早期 YIG 振荡器的电路示意图。</figcaption></figure>
+               </div>
+
+               <h3>题外话：硅晶体管的出现</h3>
+               <p>晶体管是 20 世纪的重要发明。1954 年，德州仪器研制并推向市场的硅晶体管，为高频固态器件的发展打开了新的空间。贝尔实验室的 Tanenbaum 也在此前研制出硅晶体管原型，但当时并未立即转化为商业产品。</p>
+               <figure class="oscillator-figure oscillator-figure-wide"><img src="images/yig-oscillator-1960s/figure-002.jpg" alt="德州仪器硅晶体管研发团队合影"><figcaption>德州仪器硅晶体管研发团队，摄于 1954 年。由左至右：W. Adcock、M. Jones、E. Jackson 与 J. Thornhill。</figcaption></figure>
+
+               <p>同年，Airborne Instruments Lab 的 D. H. Hornbostel 将掺杂 YIG 换成纯 YIG，并测定外磁场与振荡频率的关系。YIG 球直径约为 0.040 英寸（约 1 mm），饱和磁化强度为 1,750 高斯。不过，振荡器仍依赖外部磁场，且输出功率变化较大，尚未达到商业化条件。</p>
+               <div class="oscillator-gallery oscillator-gallery-three">
+                  <figure><img src="images/yig-oscillator-1960s/figure-003.png" alt="早期振荡器射频输出功率与频率曲线"><figcaption>射频输出功率与频率。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-004.png" alt="YIG 振荡器磁场调谐曲线"><figcaption>外加磁场与 YIG 振荡频率的关系。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-005.jpg" alt="带尺子的早期 YIG 振荡器实物"><figcaption>早期 YIG 振荡器实物，右侧可见 OSM 接口。</figcaption></figure>
+               </div>
+            </section>
+
+            <section id="improvements" class="oscillator-section">
+               <p class="oscillator-kicker">02 / 1967</p>
+               <h2>后续优化</h2>
+               <p>1967 年，Sylvania Electronic Products 的工程师 K. Hunton 制作了两款新型振荡器，其中一款采用 YIG 调谐。新设计改善了早期原型输出功率变化过大的问题；当时使用的仍是镓掺杂 YIG 球，晶体管则为德州仪器 SS7285。</p>
+               <div class="oscillator-gallery">
+                  <figure><img src="images/yig-oscillator-1960s/figure-006.png" alt="1967 年 YIG 调谐振荡器电路"><figcaption>YIG 调谐振荡器电路。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-007.png" alt="1967 年 YIG 振荡器输出功率曲线"><figcaption>输出功率随频率的变化。</figcaption></figure>
+                  <figure class="oscillator-figure-wide"><img src="images/yig-oscillator-1960s/figure-008.png" alt="YIG 谐振器 Q 值测量曲线"><figcaption>YIG 谐振器的 Q 值测量数据。</figcaption></figure>
+               </div>
+               <p>科学家和工程师逐渐认识到稳定输出功率的重要性，并开始有意识地优化振荡器，同时增加后置滤波电路以滤除不需要的频段。此时 YIG 球的 Q 值已接近 500，达到当时较好的水平。</p>
+            </section>
+
+            <section id="international" class="oscillator-section">
+               <p class="oscillator-kicker">03 / 国际探索</p>
+               <h2>日本、美国与英国的尝试</h2>
+               <h3>日本：YIG 球与耿氏二极管</h3>
+               <p>1967 年，大阪大学工业与科学研究所的 N. S. Chang、T. Hayamizu 与 Y. Matsuo 提出一种将 YIG 球与耿氏二极管结合的振荡器模型，实验使用直径约 1.26 mm 的 YIG 球。该设计仍较为初步，主要展示了 YIG 共振频率与外磁场强度之间的线性关系，但它是公开文献中较早提出这一组合的工作。文中所用 YIG 球由三菱电机提供。</p>
+               <div class="oscillator-gallery">
+                  <figure><img src="images/yig-oscillator-1960s/figure-009.png" alt="YIG 球与耿氏二极管组合的振荡器示意图"><figcaption>YIG 球与耿氏二极管组合的示意图。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-010.png" alt="振荡频率与直流磁场关系的实验曲线"><figcaption>振荡频率与直流磁场的关系。</figcaption></figure>
+               </div>
+
+               <h3>美国：渡越时间二极管与 YIG</h3>
+               <p>1967 年，Sperry Corporation 研究中心的 Martin 与 Minden 发布了关于电子可调谐二极管振荡器的报告，研究使用 YIG 对渡越时间二极管振荡器进行电子调谐，并展示了一个工作在 700 MHz 频带的原型。原文指出，这项报告仅有一份记录收录于美国国防技术信息中心，未见完整电子版。</p>
+               <p>1968 年，Martin 将设计从 700 MHz 提升至 X 波段，并改用 YIG 圆环而非 YIG 球体。该设计的输出功率高于此前的相关方案。</p>
+
+               <h3>英国：IMPATT 二极管方案</h3>
+               <p>英国贝尔法斯特女王大学的 J. A. C. Stewart 尝试使用碰撞电离雪崩渡越时间二极管（IMPATT）设计 YIG 振荡器。该方案仍较粗糙，研究者也指出 YIG 球线宽较大、材料质量有待改善。</p>
+               <div class="oscillator-gallery oscillator-gallery-three">
+                  <figure><img src="images/yig-oscillator-1960s/figure-011.jpg" alt="YIG 环形谐振器与 IMPATT 二极管结构剖面图"><figcaption>YIG 环形谐振器调谐的雪崩渡越时间振荡器剖面。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-012.png" alt="二极管振荡器连续波输出功率与频率曲线"><figcaption>连续波输出功率与频率。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-013.png" alt="调谐振荡器实验性能图"><figcaption>调谐振荡器的实验性能。</figcaption></figure>
+               </div>
+            </section>
+
+            <section id="commercial" class="oscillator-section">
+               <p class="oscillator-kicker">04 / 1969</p>
+               <h2>商业化起点：惠普 YIG 振荡器</h2>
+               <p>1969 年，惠普（Hewlett-Packard）的 John J. Dupre 在 G-MTT 国际微波研讨会上展示了首款商业 YIG 振荡器，论文题为《具有宽带缓冲放大器的 1.8 至 4.2 GHz YIG 调谐晶体管振荡器》。该设计采用 HP 35800A 晶体管和放大电路。</p>
+               <div class="oscillator-gallery oscillator-gallery-three">
+                  <figure><img src="images/yig-oscillator-1960s/figure-014.png" alt="YIG 球与耦合环结构"><figcaption>YIG 球与耦合结构。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-015.png" alt="YIG 振荡器理论史密斯圆图"><figcaption>理论计算的史密斯圆图。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-016.png" alt="YIG 振荡器测量史密斯圆图"><figcaption>实际测量的史密斯圆图。</figcaption></figure>
+                  <figure class="oscillator-figure-wide"><img src="images/yig-oscillator-1960s/figure-017.png" alt="惠普 YIG 振荡器及缓冲放大器电路图"><figcaption>惠普 35800A 振荡器与放大器电路示意图。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-018.jpg" alt="惠普 YIG 振荡器封装实物"><figcaption>带气密和磁屏蔽外壳的 YIG 振荡器。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-019.jpg" alt="惠普 YIG 振荡器内部电路"><figcaption>振荡器内部电路设计。</figcaption></figure>
+               </div>
+               <p>这套设计奠定了现代 YIG 振荡器的基本结构：频率范围约 1.8–4.2 GHz，最高频率调制率为 1 MHz，调谐线性度优于 0.1%。磁场调谐被集成在振荡器内部，使其成为独立、可集成的电子器件。</p>
+               <div class="oscillator-gallery">
+                  <figure><img src="images/yig-oscillator-1960s/figure-020.png" alt="振荡器输出功率和调谐线性度随频率变化"><figcaption>输出功率和调谐线性度随频率的变化。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-021.png" alt="振荡器频率牵引随频率变化"><figcaption>频率牵引随频率变化。</figcaption></figure>
+               </div>
+
+               <h3>转移电子振荡器与封装优化</h3>
+               <p>同年，惠普的 D. C. Hanson 提出 YIG 调谐转移电子振荡器，利用转移电子效应（耿氏效应）。该系列使用直径 0.010–0.020 英寸（0.25–0.50 mm）的 YIG 球，并采用 GaAs 振荡器设计，将放大电路制作在蓝宝石薄膜上。</p>
+               <p>整机直径约 1.8 英寸、长度约 2.0 英寸、重量约 18 盎司，通过密封 OSM 接口输出微波。设备采用磁屏蔽结构，并通过内部铜柱散热；外部引脚可控制调谐磁铁和频率调制。</p>
+               <div class="oscillator-gallery">
+                  <figure><img src="images/yig-oscillator-1960s/figure-022.jpg" alt="惠普 YIG 振荡器封装与外部接口"><figcaption>振荡器外壳及外部接口。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-023.png" alt="惠普 YIG 振荡器内部结构和磁极组件"><figcaption>磁极、偏置输入与内部散热结构。</figcaption></figure>
+                  <figure class="oscillator-figure-wide"><img src="images/yig-oscillator-1960s/figure-024.jpg" alt="输出功率和磁调谐电流随频率变化"><figcaption>输出功率及磁调谐电流随频率变化。</figcaption></figure>
+               </div>
+            </section>
+
+            <section id="varian" class="oscillator-section">
+               <p class="oscillator-kicker">05 / 1969</p>
+               <h2>同台竞争：瓦里安联合公司</h2>
+               <p>1969 年，瓦里安联合公司的 Masahiro Omori 在同一场会议上发布了基于耿氏谐振电路的 YIG 调谐振荡器。原文指出，相关设计中已观察到耿氏二极管腔模与 YIG 磁振模式之间的耦合。</p>
+               <figure class="oscillator-figure oscillator-figure-wide"><img src="images/yig-oscillator-1960s/figure-025.png" alt="瓦里安公司历史标识"><figcaption>瓦里安公司标识。</figcaption></figure>
+               <div class="oscillator-gallery">
+                  <figure><img src="images/yig-oscillator-1960s/figure-027.png" alt="耿氏二极管与单晶 YIG 球耦合结构剖面"><figcaption>耿氏二极管与单晶 YIG 球的耦合结构。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-028.jpg" alt="瓦里安 YIG 振荡器原型实物"><figcaption>瓦里安振荡器原型。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-029.png" alt="振荡器输出功率及磁调谐电流曲线"><figcaption>输出功率和磁调谐电流随频率变化。</figcaption></figure>
+                  <figure><img src="images/yig-oscillator-1960s/figure-030.png" alt="均匀进动模式与二极管电路共振关系"><figcaption>均匀进动模式与二极管电路共振。</figcaption></figure>
+                  <figure class="oscillator-figure-wide"><img src="images/yig-oscillator-1960s/figure-031.png" alt="YIG 高阶模式和杂散电路模式耦合示意"><figcaption>YIG 高阶模式与杂散电路模式的耦合示意。</figcaption></figure>
+               </div>
+               <p>对于线性调谐，最低调谐频率应略高于二极管电路谐振频率，以避开耦合区域。YIG 的杂散模式与二极管杂散模式可能导致频率和功率跳变，说明材料质量、模式抑制和器件耦合都是振荡器设计中的关键因素。</p>
+               <p>YIG 诞生于 1956 年。随着射频设备和微波技术的发展，高频振荡器需求不断增加。到 1960 年代末，YIG 振荡器已从实验探索迈向商业产品；新的技术竞争也随着 1970 年代的到来继续展开。</p>
+            </section>
+
+            <section id="glossary" class="oscillator-section oscillator-reference-section">
+               <p class="oscillator-kicker">补充资料</p>
+               <h2>术语定义</h2>
+               <dl class="oscillator-glossary">
+                  <dt>频率牵引（frequency pulling）</dt><dd>由负载阻抗变化引起的振荡频率变化。</dd>
+                  <dt>频率推移（frequency pushing）</dt><dd>由阳极电流或阳极电压变化引起的振荡频率变化。</dd>
+               </dl>
+               <h2>参考文献</h2>
+               <ol class="oscillator-references">
+                  <li>Dauksher, W. J., and J. J. Hamilton. “YIG-tuned transistor local oscillators operating to 8 GHz.” <em>Proceedings of the IEEE</em> 53.10 (1965): 1660.</li>
+                  <li>Hornbostel, D. H. “5-10 GHz YIG-tuned tunnel-diode oscillator.” <em>Proceedings of the IEEE</em> 53.11 (1965): 1751.</li>
+                  <li>Tanenbaum, Morris. <em>Bell Labs Notebook No. 25505</em>, page 30, January 26, 1954.</li>
+                  <li>Van Valkenburg, Mac E. <em>Reference Data for Engineers: Radio, Electronics, Computers and Communications.</em> Elsevier, 2001.</li>
+                  <li>Hunton, K. “YIG Tuned and Varactor Tuned L-Band Transistor Oscillator.” 1967 G-MTT International Microwave Symposium Digest. IEEE, 1967.</li>
+                  <li>Hanson, D. “YIG-tuned transferred electron oscillator using thin-film microcircuits.” 1969 IEEE International Solid-State Circuits Conference Digest of Technical Papers, vol. 12, 1969.</li>
+                  <li>Omori, M. “The YIG-Tuned Gunn Oscillator, Its Potentials and Problems.” 1969 G-MTT International Microwave Symposium, pp. 176–181. doi:10.1109/GMTT.1969.1122681.</li>
+                  <li>Chang, N. S., T. Hayamizu, and Y. Matsuo. “YIG-tuned Gunn effect oscillator.” <em>Proceedings of the IEEE</em> 55.9 (1967): 1621.</li>
+                  <li>Grace, Martin I., and Henry T. Minden. <em>Electronically Tunable Diode Oscillator.</em> Sperry Rand Research Center, 1967.</li>
+                  <li>Stewart, J. A. C. “Magnetic tuning of coaxial IMPATT oscillators.” <em>Electronics Letters</em> 24.4 (1968): 526–527.</li>
+                  <li>Day, W. B., and W. M. Jones. “X-Band Solid-State Oscillator and Mixer.” 1969 G-MTT International Microwave Symposium. IEEE, 1969.</li>
+                  <li>Vane, A. B., and V. E. Dunn. “A digitally tuned Gunn effect microstrip oscillator.” <em>Proceedings of the IEEE</em> 58.1 (1970): 171–172.</li>
+                  <li>Grace, M. I. “Magnetically tunable transit-time oscillator.” <em>Proceedings of the IEEE</em> 56.4 (1968): 771–773.</li>
+                  <li>Dupre, John J. “A 1.8 to 4.2 GHz YIG tuned transistor oscillator with a wideband buffer amplifier.” 1969 G-MTT International Microwave Symposium. IEEE, 1969.</li>
+               </ol>
+            </section>
+            <p class="oscillator-back"><a href="index.html#idabout"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 返回首页</a><a href="files/文章3.YIG振荡器系列(一)——激荡60年代.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> 下载原 PDF</a></p>
+         </article>
+      </div>
+   </main>
+   <div id="footer"></div>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/custom.js"></script>
+</body>
+</html>

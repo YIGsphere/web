@@ -1,0 +1,60 @@
+.oscillator-article { background: #f3f5f4; color: #23323a; }
+.oscillator-hero { background: #142a36; color: #fff; padding: 78px 0 58px; position: relative; }
+.oscillator-hero::after { background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px); background-size: 34px 34px; content: ""; inset: 0; opacity: .48; pointer-events: none; position: absolute; }
+.oscillator-hero-inner { position: relative; z-index: 1; }
+.oscillator-kicker { color: #bc704c; font-size: 11px; font-weight: 750; letter-spacing: .12em; margin: 0 0 16px; text-transform: uppercase; }
+.oscillator-hero h1 { color: #fff; font-size: 58px; font-weight: 750; letter-spacing: 0; line-height: 1.1; margin: 0; max-width: 900px; }
+.oscillator-deck { color: #d3dddf; font-size: 18px; line-height: 1.7; margin: 24px 0 28px; max-width: 700px; }
+.oscillator-byline { align-items: center; border-top: 1px solid rgba(255,255,255,.22); color: #bdcbca; display: flex; flex-wrap: wrap; font-size: 12px; gap: 12px 24px; max-width: 900px; padding-top: 17px; }
+.oscillator-byline a { color: #f0ad88; font-weight: 700; }
+.oscillator-byline a:hover { color: #fff; }
+.oscillator-layout { display: grid; gap: 56px; grid-template-columns: 210px minmax(0, 780px); justify-content: center; padding-bottom: 90px; padding-top: 64px; }
+.oscillator-aside { align-self: stretch; }
+.oscillator-toc { border-left: 2px solid #c87850; display: grid; gap: 13px; padding: 4px 0 4px 17px; position: sticky; top: 28px; }
+.oscillator-toc strong { color: #273942; font-size: 12px; margin-bottom: 3px; }
+.oscillator-toc a { color: #627078; font-size: 12px; line-height: 1.5; }
+.oscillator-toc a:hover { color: #ad5937; }
+.oscillator-content { min-width: 0; }
+.oscillator-section { border-bottom: 1px solid #d5dddc; padding: 0 0 48px; scroll-margin-top: 30px; }
+.oscillator-section + .oscillator-section { padding-top: 46px; }
+.oscillator-section h2 { color: #1d313b; font-size: 34px; font-weight: 740; letter-spacing: 0; line-height: 1.2; margin: 0 0 21px; }
+.oscillator-section h3 { color: #334850; font-size: 22px; font-weight: 720; letter-spacing: 0; line-height: 1.3; margin: 32px 0 14px; }
+.oscillator-content p { color: #4a5a61; font-size: 16px; line-height: 1.85; margin: 0 0 18px; }
+.oscillator-content .oscillator-lead { color: #293d45; font-size: 19px; line-height: 1.8; }
+.oscillator-gallery { align-items: start; display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 26px 0; }
+.oscillator-gallery-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.oscillator-content figure { background: #fff; border: 1px solid #dbe1df; margin: 0; min-width: 0; padding: 10px; }
+.oscillator-content figure img { display: block; height: auto; margin: 0 auto; max-height: 360px; max-width: 100%; object-fit: contain; }
+.oscillator-content figcaption { color: #6b777b; font-size: 11px; line-height: 1.55; padding: 9px 3px 1px; }
+.oscillator-gallery .oscillator-figure-wide { grid-column: 1 / -1; }
+.oscillator-figure-wide img { max-height: 440px !important; }
+.oscillator-glossary { border-left: 2px solid #c87850; margin: 0 0 38px; padding-left: 16px; }
+.oscillator-glossary dt { color: #283c44; font-size: 14px; margin: 12px 0 4px; }
+.oscillator-glossary dd { color: #59676d; font-size: 14px; line-height: 1.7; margin: 0; }
+.oscillator-references { color: #59676d; font-size: 13px; line-height: 1.75; padding-left: 22px; }
+.oscillator-references li { margin-bottom: 10px; padding-left: 4px; }
+.oscillator-back { align-items: center; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; padding-top: 24px; }
+.oscillator-back a { color: #9f5032; font-size: 13px; font-weight: 720; }
+.oscillator-back a:hover { color: #253e49; }
+@media (max-width: 991px) {
+   .oscillator-layout { gap: 36px; grid-template-columns: 170px minmax(0, 1fr); }
+   .oscillator-gallery-three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+   .oscillator-hero { padding: 56px 0 42px; }
+   .oscillator-hero h1 { font-size: 42px; }
+   .oscillator-deck { font-size: 16px; }
+   .oscillator-layout { display: block; padding-bottom: 64px; padding-top: 30px; }
+   .oscillator-aside { margin-bottom: 35px; }
+   .oscillator-toc { border-bottom: 1px solid #d5dddc; border-left: 0; display: flex; gap: 10px 16px; overflow-x: auto; padding: 0 0 14px; position: static; white-space: nowrap; }
+   .oscillator-toc strong { display: none; }
+   .oscillator-section h2 { font-size: 29px; }
+   .oscillator-content p { font-size: 15px; }
+   .oscillator-content .oscillator-lead { font-size: 17px; }
+}
+@media (max-width: 575px) {
+   .oscillator-hero h1 { font-size: 34px; }
+   .oscillator-gallery, .oscillator-gallery-three { grid-template-columns: 1fr; }
+   .oscillator-gallery .oscillator-figure-wide { grid-column: auto; }
+   .oscillator-section + .oscillator-section { padding-top: 35px; }
+}

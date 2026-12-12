@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>YIG 中的磁致伸缩效应 | 磁振精密材料</title>
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/responsive.css">
+   <link rel="stylesheet" href="css/yig-science-articles.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+   <script src="js/jquery.min.js"></script>
+   <script>$(function(){ $("#header").load("header.html"); $("#footer").load("footer.html"); });</script>
+</head>
+<body class="main-layout">
+   <div id="header"></div>
+   <main class="yig-science-article">
+      <header class="yig-science-hero">
+         <div class="container yig-science-hero-inner">
+            <p class="yig-science-kicker">磁振精密材料</p>
+            <h1>YIG 中的磁致伸缩效应</h1>
+            <p class="yig-science-deck">Magnetostriction Effect in YIG material</p>
+            <div class="yig-science-byline"><span>廊坊市机佳数控设备有限公司</span><span>地址：河北省廊坊市光明西道 194 号</span><span>电话：13933929580</span><span>赵宇彤 Yutong.zhao@yigsphere.com</span></div>
+         </div>
+      </header>
+      <div class="container yig-science-layout">
+         <aside><nav class="yig-science-toc" aria-label="文章目录"><strong>文章目录</strong><a href="#definition">磁致伸缩引起的磁滞回线</a><a href="#anisotropy">磁晶各向异性的影响</a><a href="#calculations">YIG 单晶体的磁致伸缩系数的理论计算和实验数据</a><a href="#measurements">YIG 单晶体的磁致伸缩系数的精确测量</a><a href="#references">参考文献：</a></nav></aside>
+         <article class="yig-science-content">
+            <section id="definition" class="yig-science-section">
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-000.jpg" alt="磁致伸缩效应的示意图"><figcaption>磁致伸缩效应的示意图</figcaption></figure>
+               <p>磁致伸缩效应（Magnetostriction）是软磁材料的一种特性，指的是对软磁体进行磁化后，其形状、大小会发生变化的物理现象。1842 年，詹姆斯·焦耳 (James Joule)在观察铁样品时首次发现了这种效应。</p>
+               <p>磁致伸缩现象具有各向异性。当长度为 L 的磁性材料在磁化方向上的长度变化为 ΔL 时，磁致伸缩系数可表示为：λ=ΔL/L。导致磁性材料在磁化过程中改变其形状或尺寸。由于施加磁场而导致的材料磁化强度的变化会改变磁致伸缩应变，直至达到其饱和值 λ。通常的磁致伸缩系数都非常小，在 10-6 这个数量级</p>
+               <p>类似地，电致伸缩效应是磁致伸缩效应的静电学对应。</p>
+               <h2>磁致伸缩引起的磁滞回线</h2>
+               <p>Magnetostrictive hysteresis loop</p>
+               <p>类似于磁化强度的磁滞现象，磁致伸缩也有磁滞回线。这种磁滞回线（称为“蜻蜓回线”dragonfly loop）的形状可以使用 Jiles-Atherton 模型来解释。</p>
+               <div class="yig-science-gallery">
+                  <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-001.png" alt="1045 普通碳钢的磁致伸缩实验曲线"></figure>
+                  <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-002.png" alt="加压条件下的理论计算曲线"></figure>
+               </div>
+               <p>蜻蜓回线——dragonfly loop。<br>（左）对 1045 普通碳钢的实验曲线。（右）加压条件下的理论计算曲线。</p>
+               <p>横坐标为施加外磁场的强度，单位为千高斯。纵坐标为𝜆，为磁致伸缩系数。而最大值则为饱和磁化系数𝜆𝑚𝑎𝑥 ，即我公司的表格中无量纲的磁致伸缩系数。</p>
+               <p>除此之外，磁致伸缩可能表现出非线性响应或表现出磁滞，其中磁化期间的响应与退磁期间的响应不同。这种行为可能受到材料内晶体取向和特定磁畴结构的影响。</p>
+               <p>对于 YIG 来说，由于磁致伸缩系数比较小。因此没有相关文章讨论 YIG 的蜻蜓回线。</p>
+            </section>
+            <section id="anisotropy" class="yig-science-section">
+               <h2>磁晶各向异性的影响</h2>
+               <p>对于单晶铁磁体来说，磁晶各向异性对磁致伸缩效应的影响无法忽略。首先弹性常数在不同晶相就有着不同的值。</p>
+               <p>[100]和[110]晶相的纵波传输有着细微的不同，然而[100]晶相上除了纵波还有横波。磁致伸缩效应主要和纵波有关。因此考虑到纵波，弹性系数的各向异性差别很小。</p>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-003.png" alt="YIG 不同晶相中声波的传播速度"><figcaption>YIG 不同晶相中声波的传播速度。</figcaption></figure>
+               <p>除了弹性常数以外，更有磁化强度的各向异性起作用。因此磁致伸缩效应必然是各向异性的，随着不同的晶体方向而变化。这种各向异性是材料内晶体结构和原子排列的结果。</p>
+               <p>因此 YIG 材料的磁致伸缩响应主要和难轴、易轴和中间轴对应。难轴[100]方向的磁致伸缩系数最小，易轴[111]方向最大，而中间轴[110]则处于两者之间。</p>
+               <table class="yig-science-data"><tbody>
+                  <tr><td>饱和磁致伸缩系数 λ∥ [100]晶向</td><td>-1.25 × 10<sup>-6</sup></td></tr>
+                  <tr><td>饱和磁致伸缩系数 λ∥ [110]晶向</td><td>-2.20 × 10<sup>-6</sup></td></tr>
+                  <tr><td>饱和磁致伸缩系数 λ∥ [111]晶向</td><td>-2.73 × 10<sup>-6</sup></td></tr>
+               </tbody></table>
+            </section>
+            <section id="calculations" class="yig-science-section">
+               <h2>YIG 单晶体的磁致伸缩系数的理论计算和实验数据</h2>
+               <p>在 1963 年的一篇文章[6]中，美国海军军械实验室和宾夕法尼亚大学的学者们进行了理论阐述。首先是磁弹哈密顿量由下式给出：</p>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-004.png" alt="磁弹哈密顿量公式"></figure>
+               <p>其中涉及到张量计算，笔者理论功力有限。（数值计算还是可以的）就不在此深入探究了。有兴趣的读者可以自行查阅文献。经过一番推导，可以得到磁致伸缩系数由下式给出：</p>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-005.png" alt="磁致伸缩系数公式"></figure>
+               <p>根据[6]可知，磁致伸缩系数 Δl/l (不同文献中的表示不同，这个文献取了小写的 L)这和两个系数 h1,h2 有关。泽塔 ζi 是与磁化轴的余弦（cos），卡 ξi 是和测量方向的余弦（cos）。</p>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-006.png" alt="h1,h2 和温度的关系"><figcaption>其中 h1,h2 和温度的关系。</figcaption></figure>
+               <p>其中</p>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-007.png" alt="与难轴的磁致伸缩系数直接相关的公式"></figure>
+               <p>与难轴的磁致伸缩系数直接相关。另外，</p>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-008.png" alt="与易轴的磁致伸缩系数直接相关的公式"></figure>
+               <p>则与易轴的磁致伸缩系数直接相关。[100]和[111]的方向并。因此可以推论，中间轴的[110]可由公式（5）计算得出。其中泽塔 ζ 需要取非零值。而卡 ξ 需要取 1（和测量方向）。则可以得到任意方向、平行于磁化轴的磁致伸缩系数。</p>
+               <p>在同一作者的同年的另外一篇文章[5]中，他们进行了实验并发表了更为详尽的数据。</p>
+               <figure class="yig-science-figure yig-science-wide"><img src="images/yig-magnetostriction/figure-009.png" alt="室温下钇铁石榴石磁致伸缩的场依赖性"><figcaption>室温下钇铁石榴石磁致伸缩的场依赖性。曲线显示了磁场与测量方向平行 (θ = 0) 和垂直 (θ = π/2) 时沿 [100] 和 [110] 方向的长度（宽度）变化。</figcaption></figure>
+            </section>
+            <section id="measurements" class="yig-science-section">
+               <h2>YIG 单晶体的磁致伸缩系数的精确测量</h2>
+               <p>1969 年，法国贝尔维尤固体物理实验室的学者更加精确得测量了 YIG 的磁致伸缩系数[8]。期间使用了直径高达 5.10 毫米的 YIG 单晶球体。此时 YIG 球体的供应由 Microwave Chemical Laboratories 提供，后 MCL 被 Solitron Devices, Inc.于 1968 年收购。如今 Solitron Device 已经不再有 YIG 球的相关业务。</p>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-010.png" alt="YIG 球外场方向与[110]晶相平行的磁致伸缩效应"><figcaption>YIG 球外场方向与[110]晶相平行的磁致伸缩效应。</figcaption></figure>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-011.png" alt="[100] 晶面的磁致伸缩系数随方位角的变化"><figcaption>[100] 晶面的磁致伸缩系数随方位角的变化。</figcaption></figure>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-012.png" alt="[111] 晶面的磁致伸缩系数随方位角的变化"><figcaption>[111] 晶面的磁致伸缩系数随方位角的变化。</figcaption></figure>
+               <figure class="yig-science-figure"><img src="images/yig-magnetostriction/figure-013.png" alt="[110] 晶面的磁致伸缩系数随方位角的变化"><figcaption>[110] 晶面的磁致伸缩系数随方位角的变化。</figcaption></figure>
+               <p>请注意，以上三图的纵坐标均为𝜆⊥ ，并非𝜆∥ 。而[111]晶面不是晶格的对称面，因此对于细微的晶相对齐误差非常敏感，也能解释为什么该晶面没有出现完美的 cos(6α)的调制图形。</p>
+               <h2>总结</h2>
+               <p>YIG 材料中的磁致伸缩效应主要在轴向上表现为磁致收缩。在径向上表现为磁致拉伸。且与磁化难轴、易轴、中间轴高度相关。</p>
+               <p>2023 年 7 月 11 日</p>
+            </section>
+            <section id="references" class="yig-science-section">
+               <h2>参考文献：</h2>
+               <ol class="yig-science-reference">
+                  <li>Comstock, R. L. "Magnetoelastic coupling constants of the ferrites and garnets." Proceedings of the IEEE 53.10 (1965): 1508-1517.</li>
+                  <li>Clark, A. E., and R. E. Strakna. "Elastic constants of single‐crystal YIG." Journal of Applied Physics 32.6 (1961): 1172-1173.</li>
+                  <li>Jiles, David C., and David L. Atherton. "Theory of ferromagnetic hysteresis." Journal of magnetism and magnetic materials 61.1-2 (1986): 48-60.</li>
+                  <li>Sablik, Martin J., and David C. Jiles. "Coupled magnetoelastic theory of magnetic and magnetostrictive hysteresis." IEEE transactions on magnetics 29.4 (1993): 2113-2123.</li>
+                  <li>Callen, E. R., et al. "Magnetostriction in cubic neel ferrimagnets, with application to YIG." Physical Review 130.5 (1963): 1735.</li>
+                  <li>Clark, A. E., et al. "Saturation Magnetostriction of Single‐Crystal YIG." Journal of Applied Physics 34.4 (1963): 1296-1297.</li>
+                  <li>Smith, A. B., and R. V. Jones. "Magnetostriction constants from ferromagnetic resonance." Journal of Applied Physics 34.4 (1963): 1283-1284.</li>
+                  <li>De Lacheisserie, E., and J. L. Dormann. "An Accurate Method of Determination of the Magnetostriction Coefficients. Application to YIG." physica status solidi (b) 35.2 (1969): 925-931.</li>
+               </ol>
+            </section>
+            <p class="yig-science-actions"><a href="index.html#idabout"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 返回首页</a><a href="files/文章4.YIG中的磁致伸缩效应.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> 打开原 PDF</a></p>
+         </article>
+      </div>
+   </main>
+   <div id="footer"></div>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/custom.js"></script>
+</body>
+</html>

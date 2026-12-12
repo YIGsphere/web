@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>YIG 晶向系列 (二) | 磁振精密材料</title>
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/responsive.css">
+   <link rel="stylesheet" href="css/yig-science-articles.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+   <script src="js/jquery.min.js"></script>
+   <script>$(function(){ $("#header").load("header.html"); $("#footer").load("footer.html"); });</script>
+</head>
+<body class="main-layout">
+   <div id="header"></div>
+   <main class="yig-science-article">
+      <header class="yig-science-hero">
+         <div class="container yig-science-hero-inner">
+            <p class="yig-science-kicker">磁振精密材料</p>
+            <h1>YIG 晶向系列 (二)</h1>
+            <p class="yig-science-deck">廊坊市机佳数控设备有限公司<br>地址：河北省廊坊市光明西道 194 号<br>电话：13933929580<br>赵宇彤 Yutong.zhao@yigsphere.com</p>
+         </div>
+      </header>
+      <div class="container yig-science-layout">
+         <aside><nav class="yig-science-toc" aria-label="文章目录"><strong>文章目录</strong><a href="#temperature">YIG 单晶体饱和磁化强度和温度的关系</a><a href="#axes">YIG 单晶体中的磁化难轴、易轴和中间轴</a><a href="#compensation">YIG 单晶体中的最佳热补偿轴</a><a href="#summary">总结</a><a href="#references">参考文献：</a></nav></aside>
+         <article class="yig-science-content">
+            <section id="temperature" class="yig-science-section">
+               <p class="yig-science-lead">书接上文，1956 年在贝尔实验室合成了 YIG 晶体后，随着 1960 年代早期 X 射线进动相机的进步，晶体学家通过这种方法确定了 YIG 的晶向，为 YIG 的磁晶各项异性研究打开了大门。</p>
+               <h2>YIG 单晶体饱和磁化强度和温度的关系</h2>
+               <p>1956 年，美国著名科学家弗里曼·戴森，就是提出戴森球的那个戴森，理论上预言了“理想铁磁体中的热力学行为”。（Thermodynamic Behavior of an Ideal Ferromagnet）从理想的海森堡模型铁磁体出发，推导出了铁磁体中磁化强度随温度变化的五阶项。</p>
+               <div class="yig-science-formula" role="math" aria-label="M 等于 M0 乘以括号内 1 减去 a0 T 的三分之二次方、a1 T 的五分之二次方、a2 T 的七分之二次方和 a3 T 的四次方">𝑀 = 𝑀<sub>0</sub> (1 − 𝑎<sub>0</sub> 𝑇<sup>3/2</sup> − 𝑎<sub>1</sub> 𝑇<sup>5/2</sup> − 𝑎<sub>2</sub> 𝑇<sup>7/2</sup> − 𝑎<sub>3</sub> 𝑇<sup>4</sup>)</div>
+               <p>其中，𝑀<sub>0</sub> 为绝对零度时的饱和磁化强度。</p>
+               <p>𝑎<sub>0</sub> , 𝑎<sub>1</sub> , 𝑎<sub>2</sub> 为常量，其中 1 和𝑎<sub>0</sub> 𝑇<sup>3/2</sup> 来源于简化 Bloch 理论，其中自旋波被视为具有恒定有效质量的非相互作用 Bose 粒子。𝑎<sub>1</sub> 𝑇<sup>5/2</sup> , 𝑎<sub>2</sub> 𝑇<sup>7/2</sup> 则来源于有效质量随速度的变化的修正项。</p>
+               <p>𝑇为开尔文温度。𝑇<sup>4</sup> 项来源于最低阶自旋波相互作用项。</p>
+               <p>𝑀为随温度变化的饱和磁化强度。</p>
+               <div class="yig-science-gallery">
+                  <figure class="yig-science-figure"><img src="images/yig-magnetocrystalline-anisotropy/figure-000.jpg" alt="弗里曼·戴森"></figure>
+                  <figure class="yig-science-figure"><img src="images/yig-magnetocrystalline-anisotropy/figure-001.jpg" alt="他提出的著名猜想——戴森球"><figcaption>弗里曼·戴森 和 他提出的著名猜想 —— 戴森球</figcaption></figure>
+               </div>
+               <p>早在 1962 年，仙童半导体公司的工程师 Irvin H. Solt , Jr 在研究 YIG 磁化对于温度的依赖性的时候，就有意识地去测量 YIG 晶体中不同晶向的物质特性了。他使用了[100]和[111]进行实验，并测量了(210)和(220)共振模式。实验证明，YIG 晶体的饱和磁化强度随温度的变化只与其中的三项有关，因此上面的公式变为：</p>
+               <div class="yig-science-formula" role="math" aria-label="M 等于 M0 乘以括号内 1 减去 8.19 乘 10 的负 6 次方 T 的三分之二次方，减去 1.03 乘 10 的负 7 次方 T 的五分之二次方">𝑀 = 𝑀<sub>0</sub> (1 − 8.19 × 10<sup>−6</sup> 𝑇<sup>3/2</sup> − 1.03 × 10<sup>−7</sup> 𝑇<sup>5/2</sup>)</div>
+               <p>实验验证的真实数据与理论预测只相差±0.03高斯。其中的常量则由曲线拟合测得，因此可能由高达 20%的误差。</p>
+            </section>
+            <section id="axes" class="yig-science-section">
+               <h2>YIG 单晶体中的磁化难轴、易轴和中间轴</h2>
+               <p>使用 X 射线进动相机确定晶向非常昂贵且耗时，尽管使用 X 射线反射图案技术可以将样品精确地安装在给定的晶面上，通常误差在 1 度以内。这就使得发明一种低成本、高效地确定晶向的方法非常迫切。1962 年，美国陆军信号研究与开发实验室电子管室的 MARTIN AUER 提出了一种磁场中的水银悬浮法确定易轴的方法。对于 YIG 晶体来说，易轴[111]是立方晶胞的体对角线。中间轴[110]则可以通过确定两个分离角度为 70.5°的易轴的平面角分线来获得。而难轴[100]则可以通过确定两个分离角度为 109.5°的易轴平面角分线来获得。这种方法的准确性主要受标记和安装技术的影响。</p>
+               <div class="yig-science-gallery">
+                  <figure class="yig-science-figure"><img src="images/yig-magnetocrystalline-anisotropy/figure-002.png" alt="匀强磁场中水银悬浮铁磁小球的实验图"></figure>
+                  <figure class="yig-science-figure"><img src="images/yig-magnetocrystalline-anisotropy/figure-003.png" alt="钴铁氧体的易轴与难轴示意"></figure>
+               </div>
+               <p>(左). 匀强磁场中，盘子中的水银悬浮了铁磁小球。小球在磁场作用下易轴自动与外加磁场对齐。此时使用一标记针做标记。很神奇的是编辑在排版时把图弄颠倒了，意外捕获了 60 年前的一位马大哈。</p>
+               <p>(右). 与 YIG 晶体不同的是钴铁氧体（CoFe2O4）。其易轴与难轴和 YIG 相反。图中的易轴是[100]方向，难轴是[111]方向。不过原理都是一样的。</p>
+               <p>作者使用这种新的方法测试了 YIG 球的安装并获得了满意的效果。YIG 若安装在中间轴[110]上，则可以通过旋转依次得到三个主轴。</p>
+            </section>
+            <section id="compensation" class="yig-science-section">
+               <h2>YIG 单晶体中的最佳热补偿轴</h2>
+               <p>Optimum Thermal Compensation in YIG crystal</p>
+               <p>那么我们知道了 YIG 的饱和磁化强度和温度紧密关联，所以如果要设计更好的产品，尤其是尽可能的减小 YIG 对温度的敏感性则显得至关重要。</p>
+               <p>1971 年，Watkins-Johnson 公司工程师 R. Tokheim 推导证明了 YIG 晶体中围绕着[100]轴存在一个锥形轨迹，使得 YIG 对温度的敏感性最低，也就是所谓的最佳温度平衡轴或者叫热补偿轨迹。在热补偿轨迹上的任意轴在的给定频率和温度变化范围内将产生最小的频率变化。</p>
+               <div class="yig-science-gallery">
+                  <figure class="yig-science-figure"><img src="images/yig-magnetocrystalline-anisotropy/figure-004.jpg" alt="实验设备的构造"></figure>
+                  <figure class="yig-science-figure"><img src="images/yig-magnetocrystalline-anisotropy/figure-005.jpg" alt="YIG 的围绕的[100]的热补偿轨迹"><figcaption>实验设备的构造　YIG 的围绕的[100]的热补偿轨迹</figcaption></figure>
+               </div>
+               <p>（左）在非最佳的情况下，所测得的 140 摄氏度的温度区间的频率变化大于 34MHz。共振频率区间在 3-11GHz 之间。</p>
+               <p>（右）在把磁场调整到与热补偿轨迹平行时(温度平衡轴)，同等条件下所测得的 140 摄氏度的温度区间的频率变化小于 16MHz。</p>
+               <p>1978 年，中科院物理所的贾惟义和张鹏翔在 Tokheim 的理论和实验基础上，对 YIG 的温度补偿方向做了更加精准的推导。理论上论证了[010]晶面内的[8013]方向是唯一最佳补偿方向。[225]方向则是最差补偿方向。二者相差可达两倍多，可从 12MHz 优化到 6MHz。不过文章也同时指出，对于大于 4GHz 的工作范围，这些优化的效果已无明显效果。对于专注于低频的掺镓 YIG 更具参考意义。</p>
+               <figure class="yig-science-figure yig-science-wide"><img src="images/yig-magnetocrystalline-anisotropy/figure-006.jpg" alt="最佳和最差温度平衡轴的理论计算"><figcaption>最佳优化的温度平衡轴(左)和最差优化的温度平衡轴(右)的理论计算的区别。</figcaption></figure>
+               <p>1985 年，在研究 YIG 的非线性效应时。一篇文章再次验证了沿着[110]固定的 YIG 球旋转，可以得到三个主要的磁化轴。</p>
+               <figure class="yig-science-figure yig-science-wide"><img src="images/yig-magnetocrystalline-anisotropy/figure-009.png" alt="YIG 的低功率铁磁共振"></figure>
+               <p>YIG 的低功率铁磁共振。[100]是难轴，在同等的共振频率下，所需的磁场最高，因此在图中的纵坐标最高。[111]是易轴，在同等的共振频率下，所需的磁场最低，因此在图中的纵坐标最低。[110]是中间轴，所需的磁场强度介于难轴和易轴之间，因此处于两者中间。</p>
+               <p>图中的虚线是介于难轴和易轴之间的温度平衡轴，因此如果旋转一周，则可以遇到 4 个温度平衡轴。</p>
+            </section>
+            <section id="summary" class="yig-science-section">
+               <h2>总结</h2>
+               <p>对确定了[110]晶向的 YIG 来说，在 YIG 相关产业中扮演着非常重要的作用。尤其是对于军用产品来说，对温度的工作区间有着更多的要求。通过沿[110]旋转确定温度平衡轴至今仍是产业界广泛使用的方法。</p>
+            </section>
+            <section id="references" class="yig-science-section">
+               <h2>参考文献：</h2>
+               <ol class="yig-science-reference">
+                  <li>Dyson, Freeman J. "Thermodynamic behavior of an ideal ferromagnet." Physical Review 102.5 (1956): 1230.</li>
+                  <li>Solt Jr, Irvin H. "Temperature dependence of YIG magnetization." Journal of Applied Physics 33.3 (1962): 1189-1191.</li>
+                  <li>Lüthi, B. "Thermal conductivity of yttrium iron garnet." Journal of Physics and Chemistry of Solids 23.1-2 (1962): 35-38.</li>
+                  <li>Auer, M. "Novel method to orient ferrimagnetic single-crystal spheres." IRE Transactions on Microwave Theory and Techniques 10.1 (1962): 88-88.</li>
+                  <li>Jia, Wei-yi, and Peng-xiang Zhang. The Optimum Compensation of Temperature Instability Caused By Magnetocrystalline Anisotrophy Field in YIG Microwave Devices. FOREIGN TECHNOLOGY DIV WRIGHT-PATTERSON AFB OHIO, 1978.</li>
+                  <li>贾惟义, 张鹏翔. "磁晶各向异性场引起的 YIG 单晶微波器件温度不稳定性的最佳补偿." 物理学报 3 (1976).</li>
+                  <li>McKinstry, Kevin D., Carl E. Patton, and Milind Kogekar. “Low power nonlinear effects in the ferromagnetic resonance of yttrium iron garnet.” Journal of applied physics 58.2 (1985): 925-929.</li>
+               </ol>
+               <p>2023 年 6 月 9 日星期五</p>
+            </section>
+            <p class="yig-science-actions"><a href="index.html#idabout"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> 返回首页</a><a href="files/文章2.YIG晶体中的磁晶各项异性.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> 打开原 PDF</a></p>
+         </article>
+      </div>
+   </main>
+   <div id="footer"></div>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/custom.js"></script>
+</body>
+</html>
